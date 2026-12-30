@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LotDrive - Coming soon</title>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12140f">
+<!-- An empty icon stops the browser asking for a /favicon.ico that does not exist. -->
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #12140f;
+    color: #f4f1e6;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    line-height: 1.4;
+  }
+  main {
+    min-height: 100vh;
+    min-height: 100svh;
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.25rem;
+  }
+  .brand { color: #e8ff47; font-weight: 600; }
+  h1 {
+    margin: .75rem 0;
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -.03em;
+    text-wrap: balance;
+  }
+  .lead { color: #d4cec0; }
+  .soon { margin: 1rem 0 .5rem; color: #e8ff47; font-weight: 600; }
+  .write {
+    display: block;
+    padding: .75rem 1rem;
+    background: #e8ff47;
+    color: #12140f;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+  }
+  .write:focus-visible { outline: 2px solid #f4f1e6; outline-offset: 3px; }
+  figure { border: 1px solid #3a3d32; background: #1c1e16; padding: .625rem; font-size: .75rem; }
+  .bar { color: #a39b8a; margin-bottom: .375rem; }
+  ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .25rem; }
+  li { border: 1px solid #3a3d32; padding: .375rem .5rem; min-height: 3.75rem; }
+  li b { display: block; font-weight: 600; }
+  li span { display: block; }
+  .held { background: #e8ff47; border-color: #e8ff47; color: #12140f; }
+  figcaption { margin-top: .5rem; color: #a39b8a; }
+
+  @media (min-width: 48rem) {
+    main { display: grid; grid-template-columns: 1fr 20rem; align-content: center; align-items: center; gap: 4rem; padding: 2rem; }
+    h1 { font-size: 3rem; margin: 1.25rem 0; }
+    .lead { font-size: 1.125rem; }
+    .soon { margin-top: 2rem; }
+    .write { display: inline-block; padding: .875rem 1.5rem; }
+    figure { font-size: .875rem; }
+    li { min-height: 6rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <p class="brand">LotDrive</p>
+    <h1>Get every car ready to sell, on a phone.</h1>
+    <p class="lead">LotDrive keeps the car, the lead and the dealership's website in one place.</p>
+    <p class="soon">Coming soon</p>
+    <a class="write" href="mailto:hello@lotdrivedealer.com">Write to us</a>
+  </div>
+  <figure>
+    <p class="bar">Board</p>
+    <ul>
+      <li><b>Auction</b></li>
+      <li><b>Mechanical</b></li>
+      <li class="held"><b>Photos &amp; posting</b><span>Civic EX</span><span>Held: no price</span></li>
+      <li><b>Sales floor</b></li>
+    </ul>
+    <figcaption>Made-up example. Not a real car.</figcaption>
+  </figure>
+</main>
+</body>
+</html>
